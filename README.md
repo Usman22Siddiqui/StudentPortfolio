@@ -1,4 +1,4 @@
 # StudentPortfolio
-Usman Siddiqui
-24-SE-34
+Abdullah Khan
+24-SE-76
 Software Engineering Department
